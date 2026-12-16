@@ -1,5 +1,4 @@
 # School
-PDFs of notebooks and other material from some of my college classes.
 
 | Class   | Course Name                                | Year |
 |----------|---------------------------------------------|------|
