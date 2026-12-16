@@ -27,3 +27,4 @@ PDFs of notebooks and other material from some of my college classes.
 | MATH330  | Engineering Statistics                      | 2026 |
 | PH121    | Principles of Physics I                     | 2023 |
 | PH123    | Principles of Physics II                    | 2024 |
+| PH220    | Principles of Physics III                   | 2026 |
