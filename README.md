@@ -22,6 +22,7 @@ PDFs of notebooks and other material from some of my college classes.
 | ECEN361  | Embedded Systems                            | 2026 |
 | ECEN380  | Signals and Systems                         | 2026 |
 | ECEN390  | Electromagnetics                            | 2025 |
+| ECEN470  | Feedback Control of Dynamic Systems         | 2026 |
 | ECEN499  | Senior Project                              | 2026 |
 | GECIV100 | American Heritage                           | 2022 |
 | MATH215  | Multivariable Calculus                      | 2023 |
